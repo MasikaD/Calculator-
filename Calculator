@@ -1,0 +1,16 @@
+#simple calculator
+num1=float(input("Enter first number"))# allowing user to enter first number
+num2=float(input("Enter second number"))# allowing user to enter second number
+operation=input("Enter the operation to perform(*,+,-,/,,%)")# allowing user to enter the operation
+#choosing mathematical operation to perform
+if operation == "+":
+    print(num1,"+",num2, "=", num1+num2)
+elif operation == "-":
+    print(num1,"-",num2, "=",num1-num2)
+elif operation == "*":
+    print(num1,"*",num2, "=",num1*num2)
+elif operation == "/":
+    print(num1,"/",num2, "=",num1/num2)
+else:
+   print(num1,"%",num2,"=" ,num1%num2)
+  
